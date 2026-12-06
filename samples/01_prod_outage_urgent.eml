@@ -1,0 +1,19 @@
+From: SRE On-Call <oncall@acme-cloud.io>
+To: engineering@acme-cloud.io
+Subject: [P0] Production API Gateway Outage in us-east-1
+Date: Fri, 05 Dec 2026 14:22:00 +0000
+Message-ID: <sample-p0-outage-001@acme-cloud.io>
+Content-Type: text/plain; charset="utf-8"
+
+Team,
+
+We are experiencing a P0 production outage on the primary API gateway cluster in us-east-1.
+Error rates jumped to 68% at 14:18 UTC following the TLS ingress rotation.
+
+Immediate action required:
+1. Join the incident bridge immediately.
+2. Roll back ingress-v2.14.3 on prod-us-east-1.
+3. Confirm customer-facing status page update.
+
+Regards,
+SRE On-Call

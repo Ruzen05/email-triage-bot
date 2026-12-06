@@ -1,0 +1,16 @@
+services:
+  email-triage:
+    build: .
+    container_name: email-triage-bot
+    ports:
+      - "${WEB_PORT:-8080}:8080"
+    env_file:
+      - .env
+    environment:
+      DATABASE_PATH: /app/data/email_triage.db
+      WEB_HOST: 0.0.0.0
+      WEB_PORT: 8080
+    volumes:
+      - ./data:/app/data
+      - ./samples:/app/samples:ro
+    restart: unless-stopped

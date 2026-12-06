@@ -1,0 +1,17 @@
+From: DevPulse Weekly <digest@devpulse.news>
+To: engineering@acme-cloud.io
+Subject: DevPulse #214: FastAPI 0.115 patterns, SQLite WAL & Async Python
+Date: Fri, 05 Dec 2026 09:00:00 +0000
+Message-ID: <sample-newsletter-004@devpulse.news>
+List-Unsubscribe: <https://devpulse.news/unsubscribe?id=9912>, <mailto:unsubscribe@devpulse.news>
+Precedence: bulk
+Content-Type: text/plain; charset="utf-8"
+
+Welcome to DevPulse Weekly #214!
+
+Top stories this week:
+- Scaling single-node SQLite with WAL mode and serialized async writers
+- Designing deterministic + LLM hybrid pipelines for reliable classification
+- Zero-dependency dark-mode dashboards with FastAPI
+
+To stop receiving this digest, click unsubscribe at https://devpulse.news/unsubscribe.

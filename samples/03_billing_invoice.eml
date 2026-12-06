@@ -1,0 +1,17 @@
+From: CloudHost Billing <billing@cloudhost-infra.com>
+To: finance@acme-cloud.io
+Subject: Invoice #INV-2026-8841 - Payment Due
+Date: Fri, 05 Dec 2026 11:05:00 +0000
+Message-ID: <sample-billing-invoice-003@cloudhost-infra.com>
+Content-Type: text/plain; charset="utf-8"
+
+Hello Finance Team,
+
+Your monthly infrastructure invoice #INV-2026-8841 is ready for review.
+Amount Due: $1,840.00 USD
+Due Date: December 12, 2026
+
+Please remit payment via ACH or wire referencing invoice #INV-2026-8841 to avoid service interruption.
+
+Thank you,
+CloudHost Billing Department
